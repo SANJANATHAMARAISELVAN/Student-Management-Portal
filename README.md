@@ -22,7 +22,7 @@ Demo
 
 ⚠️ Local Demo URLs – These URLs work when running the app locally.
 
-Frontend: http://localhost:5174
+Frontend: http://localhost:5173
 
 Backend: http://localhost:8090
 
